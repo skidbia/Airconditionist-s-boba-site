@@ -1,7 +1,19 @@
-<style>
-  
-header {
-  background-color: cornsilk;
+
+.covered-by-your-grace-regular {
+  font-family: "Covered By Your Grace", cursive;
+  font-weight: 400;
+  font-style: normal;
 }
+.header {
+  background-color: cornsilk;
+  font-size: 30
   
-</style>
+}
+
+body {
+  background-color: #30CCF0
+}
+
+footer {
+  background-color: #30F0B3
+}

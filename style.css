@@ -1,19 +1,51 @@
-
 .covered-by-your-grace-regular {
   font-family: "Covered By Your Grace", cursive;
   font-weight: 400;
   font-style: normal;
+
+
 }
 .header {
   background-color: cornsilk;
-  font-size: 30
-  
+  border: dashed;
+  border-width: 6px;
+  border-color: navajowhite;
+  border-radius: 20px;
+  font-size: 30;  
+}
+
+.content {
+  font-family: "Noto Sans TC", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 30;
+  font-style: italic;
+}
+
+.subheading {
+  background-color: azure;
+  font-style: italic;
+}
+
+.unrest {
+  background-color: white;
+  font-size: 25px;
+  border-radius: 30px;
+  border: solid; 
+  border-width: 5px;
+  color: darkred;
 }
 
 body {
-  background-color: #30CCF0
+  background-color: #30CCF0;
+  border-left: 5px solid blue;
+  border-right: 5px solid red;
+  border-bottom: 3px dotted white;
+  
 }
 
-footer {
-  background-color: #30F0B3
+img{
+  padding: 20px;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
 }

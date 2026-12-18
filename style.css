@@ -19,9 +19,12 @@
   font-optical-sizing: auto;
   font-weight: 30;
   font-style: italic;
+  color: deepskyblue;
+  background-color: chocolate;
 }
 
 .subheading {
+  border: solid;
   background-color: azure;
   font-style: italic;
 }
@@ -43,9 +46,14 @@ body {
   
 }
 
-img{
+img {
   padding: 20px;
-  width: 200px;
-  height: 200px;
+  width: 250px;
+  height: 250px;
   border-radius: 50%;
+}
+
+footer {
+  background-color: #30F0B3;
+  text-align: center;
 }
